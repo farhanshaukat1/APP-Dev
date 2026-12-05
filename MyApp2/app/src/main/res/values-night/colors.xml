@@ -1,0 +1,21 @@
+<resources>
+    <color name="primary">#64B5F6</color>
+    <color name="primary_dark">#1565C0</color>
+    <color name="on_primary">#0B1929</color>
+    <color name="toolbar_bg">#0D2A4D</color>
+    <color name="background">#121212</color>
+    <color name="surface">#1E1E1E</color>
+    <color name="text_primary">#EEEEEE</color>
+    <color name="text_secondary">#B0B0B0</color>
+    <color name="gradient_start">#0B1929</color>
+    <color name="gradient_end">#1B4F8A</color>
+
+    <color name="module_profile">#1565C0</color>
+    <color name="module_settings">#2E7D32</color>
+    <color name="module_notifications">#E65100</color>
+    <color name="module_messages">#6A1B9A</color>
+    <color name="module_analytics">#B71C1C</color>
+    <color name="module_calendar">#00695C</color>
+    <color name="module_files">#4E342E</color>
+    <color name="module_help">#37474F</color>
+</resources>
